@@ -1,6 +1,6 @@
 # Nisemono
 
-Make counterfeit. Educational obviously 
+Create bills. Educational obviously 
 
 ## Local development
 
